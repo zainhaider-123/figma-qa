@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node init && NEXT_DEBUG=1 next dev 2>&1 | tee nextjs-debug.log",
-    "build": "node init && next build",
-    "start": "node init && next start",
+    "dev": "NEXT_DEBUG=1 next dev 2>&1 | tee nextjs-debug.log",
+    "build": "next build",
+    "start": "next start",
     "lint": "biome check",
     "format": "biome format --write",
     "postinstall": "node scripts/postinstall.mjs",
